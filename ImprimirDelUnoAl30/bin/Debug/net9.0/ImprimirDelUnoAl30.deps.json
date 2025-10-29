@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "ImprimirDelUnoAl30/1.0.0": {
+        "runtime": {
+          "ImprimirDelUnoAl30.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ImprimirDelUnoAl30/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

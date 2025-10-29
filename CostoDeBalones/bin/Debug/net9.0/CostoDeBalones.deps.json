@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "CostoDeBalones/1.0.0": {
+        "runtime": {
+          "CostoDeBalones.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CostoDeBalones/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

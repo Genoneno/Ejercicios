@@ -1,0 +1,14 @@
+c:\Users\joshu\Documents\Ejercicios\LecturaDeCalificaciones\bin\Debug\net9.0\LecturaDeCalificaciones.exe
+c:\Users\joshu\Documents\Ejercicios\LecturaDeCalificaciones\bin\Debug\net9.0\LecturaDeCalificaciones.deps.json
+c:\Users\joshu\Documents\Ejercicios\LecturaDeCalificaciones\bin\Debug\net9.0\LecturaDeCalificaciones.runtimeconfig.json
+c:\Users\joshu\Documents\Ejercicios\LecturaDeCalificaciones\bin\Debug\net9.0\LecturaDeCalificaciones.dll
+c:\Users\joshu\Documents\Ejercicios\LecturaDeCalificaciones\bin\Debug\net9.0\LecturaDeCalificaciones.pdb
+c:\Users\joshu\Documents\Ejercicios\LecturaDeCalificaciones\obj\Debug\net9.0\LecturaDeCalificaciones.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\joshu\Documents\Ejercicios\LecturaDeCalificaciones\obj\Debug\net9.0\LecturaDeCalificaciones.AssemblyInfoInputs.cache
+c:\Users\joshu\Documents\Ejercicios\LecturaDeCalificaciones\obj\Debug\net9.0\LecturaDeCalificaciones.AssemblyInfo.cs
+c:\Users\joshu\Documents\Ejercicios\LecturaDeCalificaciones\obj\Debug\net9.0\LecturaDeCalificaciones.csproj.CoreCompileInputs.cache
+c:\Users\joshu\Documents\Ejercicios\LecturaDeCalificaciones\obj\Debug\net9.0\LecturaDeCalificaciones.dll
+c:\Users\joshu\Documents\Ejercicios\LecturaDeCalificaciones\obj\Debug\net9.0\refint\LecturaDeCalificaciones.dll
+c:\Users\joshu\Documents\Ejercicios\LecturaDeCalificaciones\obj\Debug\net9.0\LecturaDeCalificaciones.pdb
+c:\Users\joshu\Documents\Ejercicios\LecturaDeCalificaciones\obj\Debug\net9.0\LecturaDeCalificaciones.genruntimeconfig.cache
+c:\Users\joshu\Documents\Ejercicios\LecturaDeCalificaciones\obj\Debug\net9.0\ref\LecturaDeCalificaciones.dll
